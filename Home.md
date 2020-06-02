@@ -1,11 +1,11 @@
 Welcome to the peony wiki!
 
 # User Guide
-- [en](en/user-guide.md)
+- [en](https://github.com/ukui/peony/wiki/user-guide)
 # Contribution Guide
 ## Bugs Reports/Features Requests
-- [en](en/contribution-guide/bug-or-issue.md)
+- [en](https://github.com/ukui/peony/wiki/bug-or-issue)
 ## Translations Collaboration
-- [en](en/contribution-guide/translations-collaboration.md)
+- [en](https://github.com/ukui/peony/wiki/translations-collaboration)
 ## Hacking
-- [en](en/contribution-guide/hacking.md)
+- [en](https://github.com/ukui/peony/wiki/hacking)
