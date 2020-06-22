@@ -9,3 +9,6 @@ Welcome to the peony wiki!
 - [en](https://github.com/ukui/peony/wiki/translations-collaboration)
 ## Hacking
 - [en](https://github.com/ukui/peony/wiki/hacking)
+
+# 中文
+## [Peony的架构与Hacking的建议](https://github.com/ukui/peony/wiki/peony-structure-zh_CN)
