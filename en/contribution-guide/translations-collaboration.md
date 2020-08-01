@@ -10,7 +10,9 @@ To let your translation files can be updated, you should modify the .pro file (s
 
 ## Update/Generate new .ts files
 
-After you added translation targets, you can execute update-translations.sh in ${top-src-dir}/translations then you can see the target files has been generated. Note that update-translations.sh also generate the .qm file used by applications for localization. The works of package and released using this script, and auto build with debhelper, so you should not worry about it won't work.
+~~After you added translation targets, you can execute update-translations.sh in ${top-src-dir}/translations then you can see the target files has been generated. Note that update-translations.sh also generate the .qm file used by applications for localization. The works of package and released using this script, and auto build with debhelper, so you should not worry about it won't work.~~
+
+After your .ts file declaration added into TRANSLATIONS at .pro file(s), you should rebuild the project and check if new .ts files are generated at ${top-src-dir}/translations now. If not, you might use lupdate command to generate it manually.
 
 ## Translate .ts files, then emit a pull request.
 
